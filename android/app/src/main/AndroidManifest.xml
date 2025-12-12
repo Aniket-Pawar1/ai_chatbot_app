@@ -1,6 +1,19 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Internet permission for API calls to Gemini AI -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    
+    <!-- Microphone permission for speech-to-text -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    
+    <!-- Bluetooth permissions for audio devices (optional but recommended) -->
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    
+    <!-- Network state permission to check connectivity -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    
     <application
-        android:label="ai_chatbot"
+        android:label="School AI"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
